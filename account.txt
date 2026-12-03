@@ -1,2 +1,137 @@
-Add Your Facebook Account Cookies
-
+[
+    {
+        "key": "dbln",
+        "value": "%7B%2261596857741385%22%3A%22xHeeOejC%22%7D",
+        "domain": "facebook.com",
+        "path": "/login/device-based/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.232Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "datr",
+        "value": "en4Ra9eXZ_LHXVi9bRr5PeGq",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "sb",
+        "value": "en4RayyNP923bbBnfUGMh3qo",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "m_pixel_ratio",
+        "value": "3.4131100177764893",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "c_user",
+        "value": "61596857741385",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "xs",
+        "value": "3%3AHoDNfMMc5el_6Q%3A2%3A1796308815%3A-1%3A-1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "locale",
+        "value": "en_US",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "pas",
+        "value": "61596857741385%3AmGTlwkicbv",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "wl_cbv",
+        "value": "v2%3Bclient_version%3A3379%3Btimestamp%3A1796308817",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "fbl_st",
+        "value": "101224139%3BT%3A29938480",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "vpd",
+        "value": "v1%3B598x317x3.4131100177764893",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "fr",
+        "value": "0sBaxbeOAeqoSILft.AWdFPaZTekuxC-E8WVUPcsu5mzWW0MTGu98WvtdQfxqKrI5iE7c.BrEX56..AAA.0.0.BrEX-4.AWdIB9bi7W2TU1SGYH_6RgcyHlY",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "wd",
+        "value": "685x1294",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "dpr",
+        "value": "3.752533197402954",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    },
+    {
+        "key": "presence",
+        "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1796308938808%2C%22v%22%3A1%7D",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-03T14:43:52.233Z",
+        "lastAccessed": "2026-12-03T14:43:52.233Z"
+    }
+]
