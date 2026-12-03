@@ -164,9 +164,9 @@
     "autoRest": true,
     "circuitBreaker": true
   },
-  "Arafat": {
-    "api": "https://arafatas.vercel.app",
+  "Rebel": {
+    "api": "https://rebel.vercel.app",
     "version": "1.0.4",
-    "author": "ARAFAT"
+    "author": "REBEL"
   }
 }
